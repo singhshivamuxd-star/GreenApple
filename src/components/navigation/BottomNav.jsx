@@ -1,4 +1,4 @@
-import { CalendarCheck, Compass, Home, Sparkles, User } from 'lucide-react';
+import { CalendarCheck, Compass, Home, Stethoscope, User } from 'lucide-react';
 import { NavLink, useNavigate } from 'react-router-dom';
 
 const LEFT_ITEMS = [
@@ -54,16 +54,15 @@ export default function BottomNav() {
       <div className="grid grid-cols-5 items-center gap-1">
         {LEFT_ITEMS.map(renderItem)}
 
-        {/* Center Elevated AI Care Assistant Button */}
+        {/* Center Elevated Service Button */}
         <div className="flex justify-center">
           <button
             type="button"
             onClick={() => navigate('/book')}
-            aria-label="AI Care Assistant"
-            className="relative -mt-6 flex h-13 w-13 items-center justify-center rounded-full bg-gradient-to-tr from-brand-700 via-brand-500 to-lime-400 text-white shadow-lg shadow-brand-600/40 ring-4 ring-white transition hover:scale-105 active:scale-95"
+            aria-label="Request Service"
+            className="-mt-6 flex h-13 w-13 items-center justify-center rounded-full bg-gradient-to-tr from-[#4a850e] via-[#5c9c15] to-[#74b425] text-white shadow-lg shadow-brand-600/40 ring-4 ring-white transition hover:scale-105 active:scale-95"
           >
-            <span className="absolute inset-1 rounded-full border border-white/30 animate-pulse" />
-            <Sparkles className="h-6 w-6 stroke-[2.2]" />
+            <Stethoscope className="h-6 w-6 stroke-[2.2]" />
           </button>
         </div>
 

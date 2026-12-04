@@ -109,7 +109,7 @@ export default function HomePage() {
               navigate('/book?service=nursing-services');
             }
           }}
-          className="cursor-pointer overflow-hidden rounded-3xl bg-gradient-to-br from-brand-700 via-brand-600 to-brand-500 p-4 text-white shadow-lg shadow-brand-800/20 transition hover:shadow-xl active:scale-[0.99]"
+          className="cursor-pointer overflow-hidden rounded-3xl bg-gradient-to-br from-[#4a850e] via-[#5c9c15] to-[#74b425] p-4 text-white shadow-lg shadow-brand-800/20 transition hover:shadow-xl active:scale-[0.99]"
         >
           <div className="flex items-center gap-3.5">
             <img
@@ -158,7 +158,7 @@ export default function HomePage() {
           </div>
 
           {/* Interactive 7-Day Availability Strip */}
-          <div className="mt-4 grid grid-cols-7 gap-1.5 rounded-2xl bg-black/10 p-1.5 backdrop-blur-xs">
+          <div className="mt-4 grid grid-cols-7 gap-1.5 rounded-2xl bg-white/15 p-1.5 backdrop-blur-xs">
             {weekDays.map((d) => {
               const active = selectedDay === d.date;
               return (
